@@ -1,2 +1,2 @@
-import my_course_tracker
-my_course_tracker.main()
+import course_tracker
+course_tracker.main()

@@ -107,13 +107,13 @@ def update_course(data: dict, key: str, value: str):
         print("没有这个课")
         return
     old = courses[key]["watched"]
-    if value[0] == '+':
+    if value.startswith('+'):
         new_num = old + int(value[1:])
     else:
         new_num = int(value)
     new_num = max(0, min(new_num, courses[key]["total"]))
     courses[key]["watched"] = new_num
-    print(f"已更新{old}节到{new_num}节")
+    print(f"已更新：{old} → {new_num} 集")
 
 
 def main() -> None:
